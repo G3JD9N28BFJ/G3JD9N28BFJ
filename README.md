@@ -1,1 +1,1 @@
-![Profile views](https://komarev.com/ghpvc/?username=ВАШ_USERNAME&color=red)
+![Profile views](https://komarev.com/ghpvc/?username=G3JD9N28BFJ_USERNAME&color=red)
